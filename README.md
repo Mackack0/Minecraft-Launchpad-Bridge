@@ -54,6 +54,17 @@ Edit `python_bridge/config.json`:
 - **Python**: `launchpad_py` for MIDI control.
 - **Networking**: UDP (User Datagram Protocol) for low-latency updates.
 
+
+## Contributing
+
+Since I no longer have a Launchpad Mini to test this project, I would love for the community to help keep it alive! If you fix a bug, update it for a newer Minecraft version, or add support for other Launchpad models, please feel free to open a Pull Request.
+
+Let's make this project work for as many people as possible!
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 ##
 ***Developed by:***
 ```text
@@ -71,7 +82,4 @@ Edit `python_bridge/config.json`:
                      ░                        ░                        
 ```
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+> **Mackacko**
