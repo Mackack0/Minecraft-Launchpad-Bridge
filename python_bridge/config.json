@@ -1,0 +1,8 @@
+{
+    "host": "127.0.0.1",
+    "port": 5005,
+    "target_username": "Dev",
+    "led_color_xp": 44,
+    "led_color_low_hp": 3,
+    "progress_led_count": 8
+}

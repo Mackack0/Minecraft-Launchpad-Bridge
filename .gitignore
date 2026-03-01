@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+*.json
+!config.json
+
+# Java / Forge
+.gradle/
+build/
+*.jar
+*.class
+.project
+.classpath
+.settings/
+bin/
+run/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
